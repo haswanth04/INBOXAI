@@ -1,0 +1,1 @@
+"""AI service prompt templates."""

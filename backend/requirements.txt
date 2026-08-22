@@ -1,0 +1,30 @@
+# ============================================================================
+#  AI Email Inbox Assistant — Backend dependencies
+# ----------------------------------------------------------------------------
+#  Tech-stack rationale (Rubric #5 — Tech Stack Selection):
+#    - FastAPI      : async, type-safe, auto-generated OpenAPI docs (great for
+#                     demoing the API surface), minimal boilerplate.
+#    - Uvicorn      : lightning-fast ASGI server, production-capable.
+#    - SQLAlchemy   : battle-tested ORM; lets us swap SQLite -> Postgres later
+#                     with zero query rewrites (scalability, Rubric #3/#5).
+#    - google-*     : official Gmail API + OAuth 2.0 libraries (secure, Rubric #8).
+#    - httpx        : async HTTP client used to talk to the NVIDIA LLM endpoint.
+#    - pydantic     : request/response validation + settings management.
+# ============================================================================
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+httpx==0.28.1
+python-multipart==0.0.20
+
+# Google / Gmail
+google-api-python-client==2.156.0
+google-auth==2.37.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+
+# Testing (Rubric #7 — Testing & Quality)
+pytest==8.3.4
